@@ -4,7 +4,7 @@
 
 I lead agentic AI products from 0→1, and I build the evals and guardrails that decide when an agent is safe to ship. 10+ years across fintech, SaaS and marketplaces: **$9B+ in revenue platforms, 29M+ MAU, $300M+ in cost savings**.
 
-**Outside proof:** 122 merged PRs at **OpenAI, Apple, Microsoft, Google, Meta, Amazon (AWS), NVIDIA, Intel, IBM, AMD Research, Cisco (incl. Splunk), Juniper (HPE), Datadog, Elastic, Grafana, Temporal and UiPath** ([details](#-proof-from-outside))
+**Outside proof:** 122 merged PRs and 121 fixes at **OpenAI, Apple, Microsoft, Google, Meta, Amazon (AWS), NVIDIA, Intel, IBM, AMD Research, Cisco (incl. Splunk), Juniper (HPE), Datadog, Elastic, Grafana, Temporal, UiPath and Vercel** ([details](#-proof-from-outside))
 
 ## 💼 What I've shipped
 
@@ -20,7 +20,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 ## ✅ Proof from outside
 
-**122 merged PRs · 120 fixes in 112 outside repos.** None of these maintainers work with me. **[See all 122 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)**
+**122 merged PRs · 121 fixes in 113 outside repos.** None of these maintainers work with me. **[See all 122 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)**
 
 | Company | What my fix did |
 |---|---|
@@ -41,6 +41,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 | **Grafana** · [`alloy`](https://github.com/grafana/alloy/pull/7714) (3.7K★) | Alloy no longer crashes when Kubernetes misses a monitor delete, and stops scraping the deleted target |
 | **Temporal** · [`ai-integrations`](https://github.com/temporalio/ai-integrations/pull/692) | Its LangSmith and Deep Agents plugins install with the current LangSmith releases again |
 | **UiPath** · [`uipath-dev-python`](https://github.com/UiPath/uipath-dev-python/pull/144) | Its MCP server starts again on a fresh install |
+| **Vercel** · [`next-devtools-mcp`](https://github.com/vercel/next-devtools-mcp/pull/171) | Tells the agent why it can't reach a Next.js dev server on the port it asked for, instead of reporting no tools; merged unchanged by the maintainer, me as commit author |
 
 > "Thank you for the exact tools/list results and for explaining the effect on clients that use annotations for approval." ([`codebase-memory-mcp` maintainer](https://github.com/DeusData/codebase-memory-mcp/issues/2118#issuecomment-5609248676))
 
