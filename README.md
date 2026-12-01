@@ -24,7 +24,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 | Company | What my fix did |
 |---|---|
-| **OpenAI** · [`tart`](https://github.com/openai/tart/pull/1429) (8.1K★) | Rejects `--dir` and `--disk` values without a path instead of crashing |
+| **OpenAI** · [`tart`](https://github.com/openai/tart/pull/1429) (8.1K★) | Rejects `--dir` and `--disk` values without a path instead of crashing · [`tart list --quiet`](https://github.com/openai/tart/pull/1430) no longer probes every VM's disk image (2 fixes) |
 | **Apple** · [`pkl-go`](https://github.com/apple/pkl-go/pull/295) | Fixes how Apple's Pkl config language converts time values in Go |
 | **Microsoft** · [`mcp-for-beginners`](https://github.com/microsoft/mcp-for-beginners/pull/1213) (17.8K★) | Course servers failed on a fresh install; now they start (3 fixes) · also [`AutoGenesis`](https://github.com/microsoft/AutoGenesis/pull/33), [`copilot-pro-dev-samples`](https://github.com/pnp/copilot-pro-dev-samples/pull/185) |
 | **Google** · [`mcp-security`](https://github.com/google/mcp-security/pull/323) | Accepts an explicit `null` for parameters that default to `None` |
