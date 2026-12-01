@@ -4,7 +4,7 @@
 
 I lead agentic AI products from 0→1, and I build the evals and guardrails that decide when an agent is safe to ship. 10+ years across fintech, SaaS and marketplaces: **$9B+ in revenue platforms, 29M+ MAU, $300M+ in cost savings**.
 
-**Outside proof:** 124 merged PRs and 123 fixes at **OpenAI, Apple, Microsoft, Google, Meta, Amazon (AWS), NVIDIA, Intel, IBM, AMD Research, Cisco (incl. Splunk), Juniper (HPE), Datadog, Elastic, Grafana, Temporal, UiPath, Vercel and eBay** ([details](#-proof-from-outside))
+**Outside proof:** 125 merged PRs and 124 fixes at **OpenAI, Apple, Microsoft, Google, Meta, Amazon (AWS), NVIDIA, Intel, IBM, AMD Research, Cisco (incl. Splunk), Juniper (HPE), Datadog, Elastic, Grafana, Temporal, UiPath, Vercel, eBay and GoDaddy** ([details](#-proof-from-outside))
 
 ## 💼 What I've shipped
 
@@ -20,7 +20,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 ## ✅ Proof from outside
 
-**124 merged PRs · 123 fixes in 115 outside repos.** None of these maintainers work with me. **[See all 124 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)**
+**125 merged PRs · 124 fixes in 116 outside repos.** None of these maintainers work with me. **[See all 125 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)**
 
 | Company | What my fix did |
 |---|---|
@@ -43,6 +43,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 | **UiPath** · [`uipath-dev-python`](https://github.com/UiPath/uipath-dev-python/pull/144) | Its MCP server starts again on a fresh install |
 | **Vercel** · [`next-devtools-mcp`](https://github.com/vercel/next-devtools-mcp/pull/171) | Tells the agent why it can't reach a Next.js dev server on the port it asked for, instead of reporting no tools; merged unchanged by the maintainer, me as commit author |
 | **eBay** · [`evo-web`](https://github.com/eBay/evo-web/pull/1143) | Visited links in its design system's dark theme pointed at an undefined color token; now they use a defined one |
+| **GoDaddy** · [`cli`](https://github.com/godaddy/cli/pull/431) | Adding an SRV or TLSA record checked conflicts against the short name instead of the full record name, so it blamed an unrelated CNAME and `--replace-conflicting-types` could delete it; now it checks the right name |
 
 > "Thank you for the exact tools/list results and for explaining the effect on clients that use annotations for approval." ([`codebase-memory-mcp` maintainer](https://github.com/DeusData/codebase-memory-mcp/issues/2118#issuecomment-5609248676))
 
