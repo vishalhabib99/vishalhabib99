@@ -47,9 +47,9 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 > "Thank you for the exact tools/list results and for explaining the effect on clients that use annotations for approval." ([`codebase-memory-mcp` maintainer](https://github.com/DeusData/codebase-memory-mcp/issues/2118#issuecomment-5609248676))
 
-<details><summary><b>▶️ 105-second walkthrough</b> (AI-narrated)</summary><br>
+<details><summary><b>▶️ 106-second walkthrough</b> (AI-narrated)</summary><br>
 
-https://github.com/user-attachments/assets/797abf32-45f4-4015-b11c-9d6712b63f86
+https://github.com/user-attachments/assets/e0f78a3f-3ae6-41d5-8325-18c971a86d87
 
 </details>
 
