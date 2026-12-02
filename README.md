@@ -12,7 +12,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 |---|---|---|
 | 🏦 **Vanguard** | The 0→1 Agentic AI Digital Advisor, now in limited client beta<br><br>Agentic Developer Experience across the AI/ML stack: agent templates, SDKs, and evals & guardrails in every release | **85–96%** verified task success · **98%** financial-fact accuracy · **zero** unsafe actions<br><br>**100%** of agent launches gated · **98–100%** of issues caught before release · adopted by **6 Vanguard orgs** |
 | 🏢 **T-Mobile** | One of the first autonomous enterprise agentic AI platforms in US telecom | **75%** adoption · **60%** containment · **80%** CSAT · **30%** fewer support calls |
-| 🛒 **eBay** | Platform modernization and API standardization across hundreds of teams | **$300M+** in savings · **+35%** adoption · **99.9%** seller-API availability |
+| 🛒 **eBay** | Platform modernization and API standardization across hundreds of teams<br><br>Developer Experience for the Marketplace App Platform: self-service developer portal, SDK toolkits, and sandbox environments | **$300M+** in savings · **+35%** adoption · **99.9%** seller-API availability<br><br>**40%** less integration time · **40%** faster deployments |
 
 🏅 **Patent:** sole inventor, U.S. provisional application for agentic AI orchestration and governance
 
