@@ -4,7 +4,7 @@
 
 I lead agentic AI products from 0→1, and I build the evals and guardrails that decide when an agent is safe to ship. 10+ years across fintech, SaaS and marketplaces: **$9B+ in revenue platforms, 29M+ MAU, $300M+ in cost savings**.
 
-**Outside proof:** 129 merged PRs and 128 fixes at **OpenAI, Apple, Microsoft, Google, Meta, Amazon (AWS), NVIDIA, Intel, IBM, AMD Research, Cisco (incl. Splunk), Juniper (HPE), Datadog, Elastic, Grafana, Temporal, UiPath, Vercel, eBay, GoDaddy, Mozilla and Alibaba** ([details](#-proof-from-outside))
+**Outside proof:** 135 merged PRs and 134 fixes at **OpenAI, Apple, Microsoft, Google, Meta, Amazon (AWS), NVIDIA, Intel, IBM, AMD Research, Cisco (incl. Splunk), Juniper (HPE), Datadog, Elastic, Grafana, Temporal, UiPath, Vercel, eBay, GoDaddy, Mozilla, Alibaba, Docker and Workday** ([details](#-proof-from-outside))
 
 ## 💼 What I've shipped
 
@@ -20,13 +20,13 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 ## ✅ Proof from outside
 
-**129 merged PRs · 128 fixes in 118 outside repos.** None of these maintainers work with me. **[See all 129 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)**
+**135 merged PRs · 134 fixes in 122 outside repos.** None of these maintainers work with me. **[See all 135 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)**
 
 | Company | What my fix did |
 |---|---|
 | **OpenAI** · [`tart`](https://github.com/openai/tart/pull/1429) (8.1K★) | Rejects `--dir` and `--disk` values without a path instead of crashing · [`tart list --quiet`](https://github.com/openai/tart/pull/1430) no longer probes every VM's disk image (2 fixes) |
-| **Apple** · [`pkl-go`](https://github.com/apple/pkl-go/pull/295) | Fixes how Apple's Pkl config language converts time values in Go |
-| **Microsoft** · [`mcp-for-beginners`](https://github.com/microsoft/mcp-for-beginners/pull/1213) (17.8K★) | Course servers failed on a fresh install; now they start (3 fixes) · also [`AutoGenesis`](https://github.com/microsoft/AutoGenesis/pull/33), [`copilot-pro-dev-samples`](https://github.com/pnp/copilot-pro-dev-samples/pull/185) |
+| **Apple** · [`pkl-go`](https://github.com/apple/pkl-go/pull/295) | Fixes how Apple's Pkl config language converts time values in Go · also [`GCGC`](https://github.com/apple/GCGC/pull/30) |
+| **Microsoft** · [`mcp-for-beginners`](https://github.com/microsoft/mcp-for-beginners/pull/1213) (17.8K★) | Course servers failed on a fresh install; now they start (3 fixes) · also [`AutoGenesis`](https://github.com/microsoft/AutoGenesis/pull/33), [`copilot-pro-dev-samples`](https://github.com/pnp/copilot-pro-dev-samples/pull/185), [`MultiAgent-Accelerator`](https://github.com/microsoft/MultiAgent-Accelerator/pull/19), [`mcp-interviewer`](https://github.com/microsoft/mcp-interviewer/pull/54) |
 | **Google** · [`mcp-security`](https://github.com/google/mcp-security/pull/323) | Accepts an explicit `null` for parameters that default to `None` |
 | **Meta** · [`lexical`](https://github.com/meta/lexical/pull/9851) (24.1K★) | Deleting a table row no longer drops a merged cell changed earlier in the same update · also [`TorchRL`](https://github.com/pytorch/rl/pull/4711) (3.6K★) |
 | **Amazon (AWS)** · [`threat-composer`](https://github.com/awslabs/threat-composer/pull/371) | Keeps the AI tool's output clean so agents can read it, and accepts empty optional fields · also [8 AWS sample repos](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+org%3Aaws-samples&type=pullrequests) |
@@ -46,6 +46,8 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 | **GoDaddy** · [`cli`](https://github.com/godaddy/cli/pull/431) | Adding an SRV or TLSA record checked conflicts against the short name instead of the full record name, so it blamed an unrelated CNAME and `--replace-conflicting-types` could delete it; now it checks the right name |
 | **Mozilla** · [`rhino`](https://github.com/mozilla/rhino/pull/2603) | In its JavaScript engine, `splice()` with no arguments skipped the spec steps, so it ignored `Symbol.species`, never set `length` and didn't throw on a frozen array; now it runs like `splice(0, 0)` |
 | **Alibaba Cloud** · [`alibabacloud-observability-mcp-server`](https://github.com/aliyun/alibabacloud-observability-mcp-server/pull/82) | Its README install pulled in mcp 2.x, so the server failed on import; now it caps mcp below 2, and an explicit `null` search text no longer fails validation |
+| **Docker** · [`docker-agent`](https://github.com/docker/docker-agent/pull/5078) | When an agent's `edit_file` text matched more than once, it silently edited the first match and reported success, so the wrong code could change; now it refuses ambiguous edits and asks for more context, overlapping matches included |
+| **Workday** · [`canvas-kit`](https://github.com/Workday/canvas-kit/pull/4262) | Its Tabs component re-rendered forever with no items, an initial tab and an overflow button; now rendering settles |
 
 > "Thank you for the exact tools/list results and for explaining the effect on clients that use annotations for approval." ([`codebase-memory-mcp` maintainer](https://github.com/DeusData/codebase-memory-mcp/issues/2118#issuecomment-5609248676))
 
