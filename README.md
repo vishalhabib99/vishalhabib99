@@ -4,7 +4,7 @@
 
 I lead agentic AI products from 0→1, and I build the evals and guardrails that decide when an agent is safe to ship. 10+ years across fintech, SaaS and marketplaces: **$9B+ in revenue platforms, 29M+ MAU, $300M+ in cost savings**.
 
-**Outside proof:** 137 merged PRs and 136 fixes at **OpenAI, Apple, Microsoft, Google, Meta, Amazon (AWS), NVIDIA, Intel, IBM, AMD Research, Cisco (incl. Splunk), Juniper (HPE), Datadog, Elastic, Grafana, Temporal, UiPath, Vercel, eBay, GoDaddy, Mozilla, Alibaba, Docker and Workday** ([details](#-proof-from-outside))
+**Outside proof:** 139 merged PRs and 138 fixes at **OpenAI, Apple, Microsoft, Google, Meta, Amazon (AWS), NVIDIA, Intel, IBM, AMD Research, Cisco (incl. Splunk), Juniper (HPE), Datadog, Elastic, Grafana, Temporal, UiPath, Vercel, eBay, GoDaddy, Mozilla, Alibaba, Docker, Workday and Oracle** ([details](#-proof-from-outside))
 
 ## 💼 What I've shipped
 
@@ -20,7 +20,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 ## ✅ Proof from outside
 
-**137 merged PRs · 136 fixes in 124 outside repos.** None of these maintainers work with me. **[See all 137 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)**
+**139 merged PRs · 138 fixes in 125 outside repos.** None of these maintainers work with me. **[See all 139 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)**
 
 | Company | What my fix did |
 |---|---|
@@ -48,6 +48,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 | **Alibaba Cloud** · [`alibabacloud-observability-mcp-server`](https://github.com/aliyun/alibabacloud-observability-mcp-server/pull/82) | Its README install pulled in mcp 2.x, so the server failed on import; now it caps mcp below 2, and an explicit `null` search text no longer fails validation |
 | **Docker** · [`docker-agent`](https://github.com/docker/docker-agent/pull/5078) | When an agent's `edit_file` text matched more than once, it silently edited the first match and reported success, so the wrong code could change; now it refuses ambiguous edits and asks for more context, overlapping matches included |
 | **Workday** · [`canvas-kit`](https://github.com/Workday/canvas-kit/pull/4262) | Its Tabs component re-rendered forever with no items, an initial tab and an overflow button; now rendering settles |
+| **Oracle** · [`mcp`](https://github.com/oracle/mcp/pull/524) | Its Database Tools MCP server printed `ragify_column` progress messages to stdout, which corrupts the stdio JSON-RPC stream and breaks the agent's connection; they now go to the log |
 
 > "Thank you for the exact tools/list results and for explaining the effect on clients that use annotations for approval." ([`codebase-memory-mcp` maintainer](https://github.com/DeusData/codebase-memory-mcp/issues/2118#issuecomment-5609248676))
 
