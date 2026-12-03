@@ -4,7 +4,7 @@
 
 I lead agentic AI products from 0→1, and I build the evals and guardrails that decide when an agent is safe to ship. 10+ years across fintech, SaaS and marketplaces: **$9B+ in revenue platforms, 29M+ MAU, $300M+ in cost savings**.
 
-**Outside proof:** 136 merged PRs and 135 fixes at **OpenAI, Apple, Microsoft, Google, Meta, Amazon (AWS), NVIDIA, Intel, IBM, AMD Research, Cisco (incl. Splunk), Juniper (HPE), Datadog, Elastic, Grafana, Temporal, UiPath, Vercel, eBay, GoDaddy, Mozilla, Alibaba, Docker and Workday** ([details](#-proof-from-outside))
+**Outside proof:** 137 merged PRs and 136 fixes at **OpenAI, Apple, Microsoft, Google, Meta, Amazon (AWS), NVIDIA, Intel, IBM, AMD Research, Cisco (incl. Splunk), Juniper (HPE), Datadog, Elastic, Grafana, Temporal, UiPath, Vercel, eBay, GoDaddy, Mozilla, Alibaba, Docker and Workday** ([details](#-proof-from-outside))
 
 ## 💼 What I've shipped
 
@@ -20,7 +20,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 ## ✅ Proof from outside
 
-**136 merged PRs · 135 fixes in 123 outside repos.** None of these maintainers work with me. **[See all 136 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)**
+**137 merged PRs · 136 fixes in 124 outside repos.** None of these maintainers work with me. **[See all 137 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)**
 
 | Company | What my fix did |
 |---|---|
@@ -29,7 +29,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 | **Microsoft** · [`mcp-for-beginners`](https://github.com/microsoft/mcp-for-beginners/pull/1213) (17.8K★) | Course servers failed on a fresh install; now they start (3 fixes) · also [`AutoGenesis`](https://github.com/microsoft/AutoGenesis/pull/33), [`copilot-pro-dev-samples`](https://github.com/pnp/copilot-pro-dev-samples/pull/185), [`MultiAgent-Accelerator`](https://github.com/microsoft/MultiAgent-Accelerator/pull/19), [`mcp-interviewer`](https://github.com/microsoft/mcp-interviewer/pull/54) |
 | **Google** · [`mcp-security`](https://github.com/google/mcp-security/pull/323) | Accepts an explicit `null` for parameters that default to `None` |
 | **Meta** · [`lexical`](https://github.com/meta/lexical/pull/9851) (24.1K★) | Deleting a table row no longer drops a merged cell changed earlier in the same update · also [`TorchRL`](https://github.com/pytorch/rl/pull/4711) (3.6K★) |
-| **Amazon (AWS)** · [`threat-composer`](https://github.com/awslabs/threat-composer/pull/371) | Keeps the AI tool's output clean so agents can read it, and accepts empty optional fields · also [8 AWS sample repos](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+org%3Aaws-samples&type=pullrequests) |
+| **Amazon (AWS)** · [`threat-composer`](https://github.com/awslabs/threat-composer/pull/371) | Keeps the AI tool's output clean so agents can read it, and accepts empty optional fields · also [9 AWS sample repos](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+org%3Aaws-samples&type=pullrequests) |
 | **NVIDIA** · [`aistore`](https://github.com/NVIDIA/aistore/pull/395) | Keeps its MCP tools installing after the breaking MCP 2.0 release |
 | **Intel** · [`dokimi`](https://github.com/intel/dokimi/pull/243) | Doc sources broke on MCP 2.x; now they work (2 fixes) |
 | **IBM** · [`Qiskit/mcp-servers`](https://github.com/Qiskit/mcp-servers/pull/225) | Docs now use the tool names agents actually see |
