@@ -4,7 +4,7 @@
 
 I lead agentic AI products from 0→1, and I build the evals and guardrails that decide when an agent is safe to ship. 10+ years across fintech, SaaS and marketplaces: **$9B+ in revenue platforms, 29M+ MAU, $300M+ in cost savings**.
 
-**Outside proof:** 139 merged PRs and 138 fixes at **OpenAI, Apple, Microsoft, Google, Meta, Amazon (AWS), NVIDIA, Intel, IBM, AMD Research, Cisco (incl. Splunk), Juniper (HPE), Datadog, Elastic, Grafana, Temporal, UiPath, Vercel, eBay, GoDaddy, Mozilla, Alibaba, Docker, Workday and Oracle** ([details](#-proof-from-outside))
+**Outside proof:** 140 merged PRs and 139 fixes at **OpenAI, Apple, Microsoft, Google, Meta, Amazon (AWS), NVIDIA, Intel, IBM, AMD Research, Cisco (incl. Splunk), Juniper (HPE), Datadog, Elastic, Grafana, Temporal, UiPath, Vercel, eBay, GoDaddy, Mozilla, Alibaba, Docker, Workday and Oracle** ([details](#-proof-from-outside))
 
 ## 💼 What I've shipped
 
@@ -20,7 +20,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 ## ✅ Proof from outside
 
-**139 merged PRs · 138 fixes in 125 outside repos.** None of these maintainers work with me. **[See all 139 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)**
+**140 merged PRs · 139 fixes in 126 outside repos.** None of these maintainers work with me. **[See all 140 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)**
 
 | Company | What my fix did |
 |---|---|
