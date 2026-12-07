@@ -20,7 +20,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 ## ✅ Proof from outside
 
-**141 merged PRs · 140 fixes in 127 outside repos.** None of these maintainers work with me. **[See all 141 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)** · **[Agentic AI – AI Agents Fix Factory →](https://vishalhabib99.github.io/agentic-product-playbook/fix-factory/)**
+**141 merged PRs · 140 fixes in 127 outside repos.** None of these maintainers work with me. **[See all 141 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)** · **[Agentic AI – AI Agents Fix Factory →](https://vishalhabib99.github.io/agentic-product-playbook/fix-factory/)** ([LinkedIn article](https://www.linkedin.com/pulse/agentic-ai-agents-fix-factory-141-merged-prs-across-127-vishal-habib-zoi0c/))
 
 | Company | What my fix did |
 |---|---|
