@@ -157,4 +157,4 @@ AI agents reach outside tools through MCP servers. [`mcp-doctor`](https://github
 ## 📫 Reach me
 Building in the open on agent reliability. **[Follow along on GitHub →](https://github.com/vishalhabib99)**
 
-[Email](mailto:vishalhabib99@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vishal-habib/) · [Website](https://vishalhabib.netlify.app/) · [dev.to](https://dev.to/vishalhabib99) · [Book 1:1 time](https://topmate.io/vishal_habib21)
+[Email](mailto:vishalhabib99@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vishal-habib/) · [dev.to](https://dev.to/vishalhabib99) · [Book 1:1 time](https://topmate.io/vishal_habib21)
