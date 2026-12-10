@@ -65,7 +65,7 @@ https://github.com/user-attachments/assets/1918aa45-4609-4545-8016-42384dbc6ad3
 
 </details>
 
-<details><summary><b>Biggest projects</b>: langflow (157K★), mcp-for-blender (36.6K★), DeepCode (16.9K★) and 2 more</summary>
+<details><summary><b>Biggest projects</b>: langflow (157K★), mcp-for-blender (37.7K★), DeepCode (16.9K★) and 2 more</summary>
 
 - [`langflow`](https://github.com/langflow-ai/langflow/pull/15565) (157K★): built on [my PR](https://github.com/langflow-ai/langflow/pull/15523), me as co-author
 - [`mcp-for-blender`](https://github.com/ahujasid/mcp-for-blender/commit/250c00deca845c04df8c72e5b324291ee4969054) (37.7K★): me as commit author
