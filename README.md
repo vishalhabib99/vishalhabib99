@@ -62,7 +62,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 <details><summary><b>▶️ 110-second walkthrough</b> (AI-narrated)</summary><br>
 
-https://github.com/user-attachments/assets/1918aa45-4609-4545-8016-42384dbc6ad3
+https://github.com/user-attachments/assets/ad93905d-2416-40d3-bf9f-5a517298b05d
 
 </details>
 
