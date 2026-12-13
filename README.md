@@ -4,7 +4,7 @@
 
 I lead agentic AI products from 0→1, and I build the evals and guardrails that decide when an agent is safe to ship. 10+ years across fintech, SaaS and marketplaces: **$9B+ in revenue platforms, 29M+ MAU, $300M+ in cost savings**.
 
-**Outside proof:** 144 merged PRs and 143 fixes at **OpenAI, Apple, Microsoft, Google, Meta, Amazon (AWS), NVIDIA, Intel, IBM, AMD Research, Cisco (incl. Splunk), Juniper (HPE), Datadog, Elastic, Grafana, Temporal, UiPath, Vercel, eBay, GoDaddy, Mozilla, Alibaba, Docker, Workday and Oracle** ([details](#-proof-from-outside))
+**Outside proof:** 146 merged PRs and 145 fixes at **OpenAI, Apple, Microsoft, Google, Meta, Amazon (AWS), NVIDIA, Intel, IBM, AMD Research, Cisco (incl. Splunk), Juniper (HPE), Datadog, Elastic, Grafana, Temporal, UiPath, Vercel, eBay, GoDaddy, Mozilla, Alibaba, Docker, Workday, Oracle and Uber** ([details](#-proof-from-outside))
 
 ## 💼 What I've shipped
 
@@ -20,7 +20,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 ## ✅ Proof from outside
 
-**144 merged PRs · 143 fixes in 129 outside repos.** None of these maintainers work with me. **[See all 144 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)** · **[Agentic AI – AI Agents Fix Factory →](https://vishalhabib99.github.io/agentic-product-playbook/fix-factory/)** ([LinkedIn article](https://www.linkedin.com/pulse/agentic-ai-agents-fix-factory-141-merged-prs-across-127-vishal-habib-zoi0c/))
+**146 merged PRs · 145 fixes in 130 outside repos.** None of these maintainers work with me. **[See all 146 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)** · **[Agentic AI – AI Agents Fix Factory →](https://vishalhabib99.github.io/agentic-product-playbook/fix-factory/)** ([LinkedIn article](https://www.linkedin.com/pulse/agentic-ai-agents-fix-factory-141-merged-prs-across-127-vishal-habib-zoi0c/))
 
 | Company | What my fix did |
 |---|---|
@@ -33,7 +33,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 | <a href="https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+org%3ANVIDIA&amp;type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-76B900?style=flat-square" alt="NVIDIA" width="64"></a><br>[`aistore`](https://github.com/NVIDIA/aistore/pull/395) | Keeps its MCP tools installing after the breaking MCP 2.0 release |
 | <a href="https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+org%3Aintel&amp;type=pullrequests"><img src="https://img.shields.io/badge/Intel-0071C5?style=flat-square" alt="Intel" width="44"></a><br>[`dokimi`](https://github.com/intel/dokimi/pull/243) | Doc sources broke on MCP 2.x; now they work (2 fixes) |
 
-<details><summary><b>▶ 17 more companies</b>: IBM, AMD Research, Cisco, Juniper, Datadog, Elastic, Grafana, Temporal, UiPath, Vercel, eBay, GoDaddy, Mozilla, Alibaba Cloud, Docker, Workday, Oracle</summary>
+<details><summary><b>▶ 18 more companies</b>: IBM, AMD Research, Cisco, Juniper, Datadog, Elastic, Grafana, Temporal, UiPath, Vercel, eBay, GoDaddy, Mozilla, Alibaba Cloud, Docker, Workday, Oracle, Uber</summary>
 
 | Company | What my fix did |
 |---|---|
@@ -54,6 +54,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 | <a href="https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+org%3Adocker&amp;type=pullrequests"><img src="https://img.shields.io/badge/Docker-1D63ED?style=flat-square" alt="Docker" width="61"></a><br>[`docker-agent`](https://github.com/docker/docker-agent/pull/5078) | When an agent's `edit_file` text matched more than once, it silently edited the first match and reported success, so the wrong code could change; now it refuses ambiguous edits and asks for more context, overlapping matches included |
 | <a href="https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+org%3AWorkday&amp;type=pullrequests"><img src="https://img.shields.io/badge/Workday-0875E1?style=flat-square" alt="Workday" width="74"></a><br>[`canvas-kit`](https://github.com/Workday/canvas-kit/pull/4262) | Its Tabs component re-rendered forever with no items, an initial tab and an overflow button; now rendering settles |
 | <a href="https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+org%3Aoracle&amp;type=pullrequests"><img src="https://img.shields.io/badge/Oracle-C74634?style=flat-square" alt="Oracle" width="56"></a><br>[`mcp`](https://github.com/oracle/mcp/pull/524) | Its Database Tools MCP server printed `ragify_column` progress messages to stdout, which corrupts the stdio JSON-RPC stream and breaks the agent's connection; they now go to the log |
+| <a href="https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+org%3Auber&amp;type=pullrequests"><img src="https://img.shields.io/badge/Uber-000000?style=flat-square" alt="Uber" width="46"></a><br>[`causalml`](https://github.com/uber/causalml/pull/1093) (6.1K★) | Its one-hot encoder dropped a column on new data that held only base values, so every later feature shifted into the wrong position; now the output keeps the fitted width · [`cat_continuous`](https://github.com/uber/causalml/pull/1094) labeled its "High" bins with the wrong percentiles and ignored 11 of its 20 cut-offs; now each bin matches its cut-off |
 
 </details>
 
