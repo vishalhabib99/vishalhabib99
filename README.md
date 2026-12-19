@@ -4,7 +4,7 @@
 
 I lead agentic AI products from 0→1, and I build the evals and guardrails that decide when an agent is safe to ship. 10+ years across fintech, SaaS and marketplaces: **$9B+ in revenue platforms, 29M+ MAU, $300M+ in cost savings**.
 
-**Outside proof:** 152 merged PRs and 151 fixes at **OpenAI, Apple, Google, Microsoft, NVIDIA, Amazon (AWS), Meta, AMD Research, Cisco (incl. Splunk), Oracle, Intel, IBM, Netflix, Alibaba, Uber, Datadog, eBay, Workday, Juniper (HPE), GoDaddy, Vercel, Grafana, Elastic, UiPath, Temporal, Docker, Honeycomb and Mozilla** ([details](#-proof-from-outside))
+**Outside proof:** 153 merged PRs and 152 fixes at **OpenAI, Apple, Google, Microsoft, NVIDIA, Amazon (AWS), Meta, AMD Research, Cisco (incl. Splunk), Oracle, Intel, IBM, Netflix, Alibaba, Uber, Datadog, eBay, Workday, Juniper (HPE), GoDaddy, Vercel, Grafana, Elastic, UiPath, Temporal, Docker, Honeycomb and Mozilla** ([details](#-proof-from-outside))
 
 ## 💼 What I've shipped
 
@@ -20,7 +20,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 ## ✅ Proof from outside
 
-**152 merged PRs · 151 fixes in 136 outside repos.** None of these maintainers work with me. **[See all 152 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)** · **[Agentic AI – AI Agents Fix Factory →](https://vishalhabib99.github.io/agentic-product-playbook/fix-factory/)** ([LinkedIn article](https://www.linkedin.com/pulse/agentic-ai-agents-fix-factory-141-merged-prs-across-127-vishal-habib-zoi0c/))
+**153 merged PRs · 152 fixes in 137 outside repos.** None of these maintainers work with me. **[See all 153 on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)** · **[Agentic AI – AI Agents Fix Factory →](https://vishalhabib99.github.io/agentic-product-playbook/fix-factory/)** ([LinkedIn article](https://www.linkedin.com/pulse/agentic-ai-agents-fix-factory-141-merged-prs-across-127-vishal-habib-zoi0c/))
 
 | Company | What my fix did |
 |---|---|
