@@ -139,11 +139,12 @@ AI agents reach outside tools through MCP servers. [`mcp-doctor`](https://github
 - 🏦 **Fintech: Vanguard.** Product strategy for **Digital Advisor** and **Personal Advisor** ($6B+ LOB, 4M+ MAU) at the world's second-largest asset manager (~$12T AUM).
   - Architecting the Agentic AI Digital Advisor from 0→1, now in limited client beta (7+ use cases; 85–96% verified task success, 98% financial-fact accuracy, zero unsafe actions).
   - Scope: LLM orchestration, agent workflows, model evals and FINRA/SEC-aligned responsible AI.
-  - Also launched **T-Mobile Money** and, earlier, digital lending modernization at Axis Bank.
+  - Earlier in fintech: digital lending modernization at Axis Bank.
 - 🏢 **SaaS & enterprise platforms: T-Mobile.** Product lead for T-Life, the flagship app ($3B+ LOB, 25M+ MAU); mentored 3 PMs and led a 40+ person org.
   - Launched one of the first autonomous enterprise Agentic AI platforms in US telecom: **75% adoption, 60% containment, 80% CSAT, 30% fewer support calls**.
   - Built the IntentCX AI governance and eval framework (NIST AI RMF), adopted by 3 more teams.
   - AI personalization: **+27% engagement, +15% conversion**.
+  - Also launched **T-Mobile Money**, the fee-free digital banking product.
 - 🛒 **Marketplaces & E-commerce: eBay.** Drove **$300M+ in savings** and **+35% adoption** through platform modernization and API standardization across hundreds of teams; 40% faster deploys, 99.9% availability on seller APIs.
 - 🩺 **Earlier, healthcare: Premera Blue Cross.** Billing and payment redesign that cut task completion time 25%.
 
