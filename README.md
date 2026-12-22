@@ -24,6 +24,8 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 **154 merged PRs · 153 fixes in 138 outside repos.** None of these maintainers work with me. **[See them on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)** · **[Agentic AI – AI Agents Fix Factory →](https://vishalhabib99.github.io/ai-product-manager-playbook/fix-factory/)** ([LinkedIn article](https://www.linkedin.com/pulse/agentic-ai-agents-fix-factory-141-merged-prs-across-127-vishal-habib-zoi0c/))
 
+**💬 20+ accepted answers** to other developers' questions, in projects including [OpenSSL](https://github.com/openssl/openssl/discussions/34615#discussioncomment-20610072), [Pipenv](https://github.com/pypa/pipenv/discussions/6943#discussioncomment-20603076), [Argo Workflows](https://github.com/argoproj/argo-workflows/discussions/14187#discussioncomment-20602757) and [Colima](https://github.com/abiosoft/colima/discussions/1698#discussioncomment-20602994). **[See them all →](https://github.com/search?q=answered-by%3Avishalhabib99&type=discussions)**
+
 | Company | What my fix did |
 |---|---|
 | <a href="https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+org%3Aopenai&amp;type=pullrequests"><img src="https://img.shields.io/badge/OpenAI-000000?style=flat-square" alt="OpenAI" width="64"></a><br>[`tart`](https://github.com/openai/tart/pull/1429) (8.3K★) | Rejects `--dir` and `--disk` values without a path instead of crashing · [`tart list --quiet`](https://github.com/openai/tart/pull/1430) no longer probes every VM's disk image · [`tart prune`](https://github.com/openai/tart/pull/1428) also removes tag symlinks left pointing at a deleted image (3 fixes) |
