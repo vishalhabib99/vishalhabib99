@@ -4,7 +4,7 @@
 
 I lead agentic AI products from 0→1, and I build the evals and guardrails that decide when an agent is safe to ship. 10+ years across fintech, SaaS and marketplaces: **$9B+ in revenue platforms, 29M+ MAU, $300M+ in cost savings**.
 
-**Outside proof:** 154 merged PRs and 153 fixes at **OpenAI, Apple, Google, Microsoft, NVIDIA, Amazon (AWS), Meta, AMD Research, Cisco (incl. Splunk), Oracle, Intel, IBM, Netflix, Alibaba, Uber, Datadog, eBay, Workday, Juniper (HPE), GoDaddy, Vercel, Grafana, Elastic, UiPath, Temporal, Docker, Honeycomb and Mozilla** ([details](#-proof-from-outside))
+**Outside proof:** 154 merged PRs and 153 fixes across 138 outside repos, including **OpenAI, Apple, Google, Microsoft, NVIDIA, Amazon (AWS), Meta, AMD Research, Cisco (incl. Splunk), Oracle, Intel, IBM, Netflix, Alibaba, Uber, Datadog, eBay, Workday, Juniper (HPE), GoDaddy, Vercel, Grafana, Elastic, UiPath, Temporal, Docker, Honeycomb and Mozilla** ([details](#-proof-from-outside))
 
 ## 💼 What I've shipped
 
