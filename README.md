@@ -10,7 +10,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 | | What I shipped | Results |
 |---|---|---|
-| 🏦 **Vanguard** | **Agentic Developer Experience:** the evals & guardrails framework used org-wide to build and ship AI agents, with golden-path templates and SDKs in the release path<br><br>**AI Digital Advisor:** the 0→1 agentic advisor for clients, now in limited client beta | *DevEx:* **35%** faster from idea to production agent · **100%** of agent launches gated · **98–100%** of issues caught before release · used **org-wide**<br><br>*Advisor:* **85–96%** verified task success across use cases · **98%** financial-fact accuracy · **zero** unsafe actions<br><br>*How it's measured:* task success checked against ground truth; launch gates set before build; golden datasets and LLM judges calibrated against human experts, run in CI/CD |
+| 🏦 **Vanguard** | **Agentic Developer Experience:** the evals & guardrails framework used org-wide to build and ship AI agents, with golden-path templates and SDKs in the release path<br><br>**AI Digital Advisor:** the 0→1 agentic advisor for clients, now live with 10% of core clients | *DevEx:* **35%** faster from idea to production agent · **100%** of agent launches gated · **98–100%** of issues caught before release · used **org-wide**<br><br>*Advisor (beta results):* **85–96%** verified task success across use cases · **98%** financial-fact accuracy · **zero** unsafe actions<br><br>*How it's measured:* task success checked against ground truth; launch gates set before build; golden datasets and LLM judges calibrated against human experts, run in CI/CD |
 | 🏢 **T-Mobile** | T-Mobile's first enterprise agentic AI platform | **75%** adoption · **60%** containment · **80%** CSAT · **30%** fewer support calls |
 | 🛒 **eBay** | **Platform modernization:** API standardization and the move to cloud-native microservices across hundreds of teams<br><br>**Developer Experience:** self-service developer portal, SDK toolkits, and sandbox environments | *Platform:* **$300M+** in savings · **+35%** adoption · **99.9%** seller-API availability<br><br>*DevEx:* **40%** less integration time for third-party developers |
 
@@ -143,7 +143,7 @@ https://github.com/user-attachments/assets/e782c5b5-f515-4ba2-b77f-ebfa4bc58cd2
 <details><summary><b>Full career</b>: Vanguard · T-Mobile · eBay · earlier roles</summary><br>
 
 - 🏦 **Fintech: Vanguard.** Product strategy for **Digital Advisor** and **Personal Advisor** ($6B+ LOB, 4M+ MAU) at the world's second-largest asset manager (~$12T AUM).
-  - Architecting the Agentic AI Digital Advisor from 0→1, now in limited client beta (7+ use cases; 85–96% verified task success, 98% financial-fact accuracy, zero unsafe actions).
+  - Architecting the Agentic AI Digital Advisor from 0→1, now live with 10% of core clients (7+ use cases; beta results: 85–96% verified task success, 98% financial-fact accuracy, zero unsafe actions).
   - Scope: LLM orchestration, agent workflows, model evals and FINRA/SEC-aligned responsible AI.
   - Earlier in fintech: digital lending modernization at Axis Bank.
 - 🏢 **SaaS & enterprise platforms: T-Mobile.** Product lead for T-Life, the flagship app ($3B+ LOB, 25M+ MAU); mentored 3 PMs and led a 40+ person org.
