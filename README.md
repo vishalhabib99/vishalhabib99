@@ -4,7 +4,7 @@
 
 I lead agentic AI products from 0→1, and I build the evals and guardrails that decide when an agent is safe to ship. 10+ years across fintech, SaaS and marketplaces: **$9B+ in revenue platforms, 29M+ MAU, $300M+ in cost savings**.
 
-**Outside proof:** 155 merged PRs and 154 fixes across 139 outside repos, including **OpenAI, Apple, Google, Microsoft, NVIDIA, Amazon (AWS), Meta, AMD Research** and 20 more companies ([details](#-proof-from-outside))
+**Outside proof:** 155 merged PRs and 154 fixes across 139 outside repos, including **OpenAI, Apple, Google, Microsoft, NVIDIA, Amazon (AWS), Meta, AMD Research, Netflix** and 19 more companies ([details](#-proof-from-outside))
 
 ## 💼 What I've shipped
 
