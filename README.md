@@ -4,7 +4,7 @@
 
 I lead agentic AI products from 0→1, and I build the evals and guardrails that decide when an agent is safe to ship. 10+ years across fintech, SaaS and marketplaces: **$9B+ in revenue platforms, 29M+ MAU, $300M+ in cost savings**.
 
-**Outside proof:** 154 merged PRs and 153 fixes across 138 outside repos, including **OpenAI, Apple, Google, Microsoft, NVIDIA, Amazon (AWS), Meta, AMD Research, Cisco (incl. Splunk), Oracle, Intel, IBM, Netflix, Alibaba, Uber, Datadog, eBay, Workday, Juniper (HPE), GoDaddy, Vercel, Grafana, Elastic, UiPath, Temporal, Docker, Honeycomb and Mozilla** ([details](#-proof-from-outside))
+**Outside proof:** 155 merged PRs and 154 fixes across 139 outside repos, including **OpenAI, Apple, Google, Microsoft, NVIDIA, Amazon (AWS), Meta, AMD Research, Cisco (incl. Splunk), Oracle, Intel, IBM, Netflix, Alibaba, Uber, Datadog, eBay, Workday, Juniper (HPE), GoDaddy, Vercel, Grafana, Elastic, UiPath, Temporal, Docker, Honeycomb and Mozilla** ([details](#-proof-from-outside))
 
 ## 💼 What I've shipped
 
@@ -22,7 +22,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 ## ✅ Proof from outside
 
-**154 merged PRs · 153 fixes in 138 outside repos.** None of these maintainers work with me. **[See them on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)** · **[Agentic AI – AI Agents Fix Factory →](https://vishalhabib99.github.io/ai-product-manager-playbook/fix-factory/)** ([LinkedIn article](https://www.linkedin.com/pulse/agentic-ai-agents-fix-factory-141-merged-prs-across-127-vishal-habib-zoi0c/))
+**155 merged PRs · 154 fixes in 139 outside repos.** None of these maintainers work with me. **[See them on GitHub →](https://github.com/search?q=author%3Avishalhabib99+is%3Apr+is%3Amerged+-user%3Avishalhabib99&type=pullrequests)** · **[Agentic AI – AI Agents Fix Factory →](https://vishalhabib99.github.io/ai-product-manager-playbook/fix-factory/)** ([LinkedIn article](https://www.linkedin.com/pulse/agentic-ai-agents-fix-factory-141-merged-prs-across-127-vishal-habib-zoi0c/))
 
 **💬 20+ accepted answers** to developers' questions on [OpenSSL](https://github.com/openssl/openssl/discussions/34615#discussioncomment-20610072), [Pipenv](https://github.com/pypa/pipenv/discussions/6943#discussioncomment-20603076), [Argo Workflows](https://github.com/argoproj/argo-workflows/discussions/14187#discussioncomment-20602757), [Colima](https://github.com/abiosoft/colima/discussions/1698#discussioncomment-20602994) and more. **[See them all →](https://github.com/search?q=answered-by%3Avishalhabib99&type=discussions)**
 
