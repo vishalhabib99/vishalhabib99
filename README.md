@@ -88,9 +88,9 @@ AI agents reach outside tools through MCP servers. [`mcp-doctor`](https://github
 
 > "Thank you for the exact tools/list results and for explaining the effect on clients that use annotations for approval." ([`codebase-memory-mcp` maintainer](https://github.com/DeusData/codebase-memory-mcp/issues/2118#issuecomment-5609248676))
 
-<details><summary><b>▶️ 111-second walkthrough</b> (AI-narrated)</summary><br>
+<details><summary><b>▶️ 107-second walkthrough</b> (AI-narrated)</summary><br>
 
-https://github.com/user-attachments/assets/e782c5b5-f515-4ba2-b77f-ebfa4bc58cd2
+https://github.com/user-attachments/assets/c1404d62-1fd4-40e0-99dd-1116f63f83bd
 
 </details>
 
