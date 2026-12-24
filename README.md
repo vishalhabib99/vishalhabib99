@@ -90,7 +90,7 @@ AI agents reach outside tools through MCP servers. [`mcp-doctor`](https://github
 
 <details><summary><b>▶️ 107-second walkthrough</b> (AI-narrated)</summary><br>
 
-https://github.com/user-attachments/assets/c1404d62-1fd4-40e0-99dd-1116f63f83bd
+https://github.com/user-attachments/assets/32abeb29-c7de-4612-bda4-5c0a3a03c2cc
 
 </details>
 
