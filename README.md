@@ -22,7 +22,21 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 ## 🩺 Agentic AI · mcp-doctor: evals and guardrails for AI agents and MCP servers
 
-AI agents reach outside tools through MCP servers. [`mcp-doctor`](https://github.com/vishalhabib99/mcp-doctor) checks whether an agent can really use a server, and blocks the release when a bug will break the agent, even if every grade is an A. **[Scan your server →](https://github.com/vishalhabib99/mcp-doctor/issues/new?template=scan-request.yml)**
+**Try [`mcp-doctor`](https://github.com/vishalhabib99/mcp-doctor) now** (needs [uv](https://docs.astral.sh/uv)). Find the broken MCP servers in Claude, Cursor, VS Code and Codex, and repair the ones it can. It asks before it changes anything:
+
+```bash
+uvx mcp-server-lint@latest checkup --fix
+```
+
+Get a Python command-line tool that crashes on start running again:
+
+```bash
+uvx mcp-server-lint@latest revive thefuck
+```
+
+<img src="https://raw.githubusercontent.com/vishalhabib99/mcp-doctor/main/docs/revive.svg" alt="mcp-doctor revive runs thefuck, which crashes because distutils is missing, then finds that it starts on Python 3.11 and prints the install command" width="700">
+
+**Building a server or an agent?** AI agents reach outside tools through MCP servers. [`mcp-doctor`](https://github.com/vishalhabib99/mcp-doctor) checks whether an agent can really use a server, and blocks the release when a bug will break the agent, even if every grade is an A. **[Scan your server →](https://github.com/vishalhabib99/mcp-doctor/issues/new?template=scan-request.yml)**
 
 - **Coverage:** finds [15,755 of 15,977 tools across 805 real servers](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/coverage.md), every miss published.
 - **Census:** [3,923 servers and 147,646 tools scanned](https://dev.to/vishalhabib99/i-scanned-3923-mcp-servers-1-in-4-tools-leaves-the-model-guessing-1n99); 1 in 4 tools leaves the model guessing.
@@ -30,9 +44,9 @@ AI agents reach outside tools through MCP servers. [`mcp-doctor`](https://github
 - **First outside CI user:** [`jupyter-mcp-server`](https://github.com/datalayer/jupyter-mcp-server/pull/488), after its maintainer asked for it.
 - **Dogfooding:** [150 bugs found and fixed in mcp-doctor itself](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/BUILD_LOG.md) ([postmortem](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/postmortem-69-bugs.md)).
 
-<img src="https://raw.githubusercontent.com/vishalhabib99/mcp-doctor/main/docs/demo.svg" alt="Animated mcp-doctor demo in four steps: a server grades an A but has a bug that will break an agent, the release verdict BLOCKs it, --fix fixes it and the verdict becomes SHIP, then guard catches a live call that reported success without writing the file" width="700">
-
 <details><summary><b>What it does</b>: scan, guard, fuzz and verdict, fix-upstream, leaderboard</summary><br>
+
+<img src="https://raw.githubusercontent.com/vishalhabib99/mcp-doctor/main/docs/demo.svg" alt="Animated mcp-doctor demo in four steps: a server grades an A but has a bug that will break an agent, the release verdict BLOCKs it, --fix fixes it and the verdict becomes SHIP, then guard catches a live call that reported success without writing the file" width="700">
 
 - 🔍 **Scan:** open an issue with your repo URL, get a report that leads with what will break an agent ([example](https://github.com/vishalhabib99/mcp-doctor/issues/9)); also a [GitHub Action](https://github.com/vishalhabib99/mcp-doctor#github-action) and a [Claude Code, Codex or Cursor plugin](https://github.com/vishalhabib99/mcp-doctor#plugin-for-claude-code-codex-and-cursor).
 - 🛡️ **[`guard`](https://github.com/vishalhabib99/mcp-doctor#guard--catch-tool-calls-that-report-success-but-didnt-work):** one line adds a live check for likely prompt-injection leaks and "successes" that didn't happen; inside Claude Code's agent harness, it stopped an agent planting a `.git` hook and leaking a `.env` token.
