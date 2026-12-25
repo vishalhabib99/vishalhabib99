@@ -36,6 +36,8 @@ uvx mcp-server-lint@latest revive thefuck
 
 <img src="https://raw.githubusercontent.com/vishalhabib99/mcp-doctor/main/docs/revive.svg" alt="mcp-doctor revive runs thefuck, which crashes because distutils is missing, then finds that it starts on Python 3.11 and prints the install command" width="700">
 
+**[Exact errors and tested fixes for 6 popular tools →](https://vishalhabib99.github.io/mcp-doctor/python-tools/)** including thefuck, pgcli and shell-gpt.
+
 **Building a server or an agent?** AI agents reach outside tools through MCP servers. [`mcp-doctor`](https://github.com/vishalhabib99/mcp-doctor) checks whether an agent can really use a server, and blocks the release when a bug will break the agent, even if every grade is an A. **[Scan your server →](https://github.com/vishalhabib99/mcp-doctor/issues/new?template=scan-request.yml)**
 
 - **Coverage:** finds [15,755 of 15,977 tools across 805 real servers](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/coverage.md), every miss published.
