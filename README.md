@@ -45,7 +45,7 @@ uvx mcp-server-lint@latest revive shell-gpt
 
 **[Tested fixes for 6 popular tools →](https://vishalhabib99.github.io/mcp-doctor/python-tools/)** including shell-gpt, pgcli and hug.
 
-<details><summary><b>What it does, in plain English</b>: checks that the tools an AI agent relies on really work, before launch and while it runs</summary><br>
+<details><summary><b>What it does</b>: checks that the tools an AI agent relies on really work, before launch and while it runs</summary><br>
 
 <img src="https://raw.githubusercontent.com/vishalhabib99/mcp-doctor/main/docs/demo.svg" alt="Animated mcp-doctor demo in four steps: a server grades an A but has a bug that will break an agent, the release verdict BLOCKs it, --fix fixes it and the verdict becomes SHIP, then guard catches a live call that reported success without writing the file" width="700">
 
