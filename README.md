@@ -10,9 +10,11 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 | | What I shipped | Results |
 |---|---|---|
-| 🏦 **Vanguard** | **Agentic Developer Experience:** the evals & guardrails framework used org-wide to build and ship AI agents, with golden-path templates and SDKs in the release path<br><br>**AI Digital Advisor:** the 0→1 agentic advisor for clients, now live with 10% of core clients | *DevEx:* **35%** faster from idea to production agent · **100%** of agent launches gated · **98–100%** of issues caught before release · used **org-wide**<br><br>*Advisor (beta results):* **85–96%** verified task success across use cases · **98%** financial-fact accuracy · **zero** unsafe actions<br><br>*How it's measured:* task success checked against ground truth; launch gates set before build; golden datasets and LLM judges calibrated against human experts, run in CI/CD |
+| 🏦 **Vanguard** | **Agentic Developer Experience:** the evals & guardrails framework used org-wide to build and ship AI agents, with golden-path templates and SDKs in the release path<br><br>**AI Digital Advisor:** the 0→1 agentic advisor for clients, now live with 10% of core clients | *DevEx:* **35%** faster from idea to production agent · **100%** of agent launches gated · **98–100%** of issues caught before release · used **org-wide**<br><br>*Advisor (beta results):* **85–96%** verified task success across use cases · **98%** financial-fact accuracy · **zero** unsafe actions |
 | 🏢 **T-Mobile** | T-Mobile's first enterprise agentic AI platform | **75%** adoption · **60%** containment · **80%** CSAT · **30%** fewer support calls |
 | 🛒 **eBay** | **Platform modernization:** API standardization and the move to cloud-native microservices across hundreds of teams<br><br>**Developer Experience:** self-service developer portal, SDK toolkits, and sandbox environments | *Platform:* **$300M+** in savings · **+35%** adoption · **99.9%** seller-API availability<br><br>*DevEx:* **40%** less integration time for third-party developers |
+
+📏 **How the Vanguard results are measured:** task success is checked against ground truth, and launch gates are set before build. Golden datasets and LLM judges, calibrated against human experts, run in CI/CD.
 
 🏅 **Patent:** sole inventor, U.S. provisional application for agentic AI orchestration and governance
 
@@ -27,7 +29,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 **What I built:** [`mcp-doctor`](https://github.com/vishalhabib99/mcp-doctor) checks whether an agent can really use a server, and blocks the release when a bug will break the agent, even if every grade is an A. **[Scan your server →](https://github.com/vishalhabib99/mcp-doctor/issues/new?template=scan-request.yml)**
 
 - **Real bugs, fixed upstream:** maintainers merged fixes for what it found at [Google](https://github.com/google/mcp-security/pull/323), [Microsoft](https://github.com/microsoft/AutoGenesis/pull/33), [NVIDIA](https://github.com/NVIDIA/aistore/pull/395) and [IBM](https://github.com/ibm-foundation/AssetOpsBench/pull/666).
-- **First outside CI user:** [`jupyter-mcp-server`](https://github.com/datalayer/jupyter-mcp-server/pull/488), after its maintainer asked for it.
+- **In use:** [`jupyter-mcp-server`](https://github.com/datalayer/jupyter-mcp-server/pull/488) (1.4K★) runs it on every PR, after its maintainer asked for it.
 - **Tested at scale:** [3,923 servers and 147,646 tools scanned](https://dev.to/vishalhabib99/i-scanned-3923-mcp-servers-1-in-4-tools-leaves-the-model-guessing-1n99); 1 in 4 tools leaves the model guessing.
 - **Misses published:** finds [15,755 of 15,977 tools across 805 real servers](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/coverage.md), plus [150 bugs found and fixed in mcp-doctor itself](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/BUILD_LOG.md) ([postmortem](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/postmortem-69-bugs.md)).
 
@@ -51,7 +53,7 @@ uvx mcp-server-lint@latest revive shell-gpt
 - 🛡️ **[`guard`](https://github.com/vishalhabib99/mcp-doctor#guard--catch-tool-calls-that-report-success-but-didnt-work):** one line adds a live check for likely prompt-injection leaks and "successes" that didn't happen; inside Claude Code's agent harness, it stopped an agent planting a `.git` hook and leaking a `.env` token.
 - 🧪 **[`fuzz` and `verdict`](https://github.com/vishalhabib99/mcp-doctor#fuzz-and-verdict--launch-the-server-and-check-it):** launches a server, tests how it fails and returns SHIP, FIX-FIRST or BLOCK; a bug that will break an agent blocks, even when every grade is an A.
 - 🤖 **[`fix-upstream`](https://github.com/vishalhabib99/mcp-doctor/blob/main/plugin/skills/fix-upstream/SKILL.md):** an agent that turns a finding into a tested PR I approve first; its first real PR [merged at AMD's intellikit](https://github.com/AMDResearch/intellikit/pull/202) in 41 minutes ([write-up](https://dev.to/vishalhabib99/before-i-let-an-agent-open-prs-on-strangers-repos-i-made-it-earn-it-27od)).
-- 📊 **[Leaderboard](https://vishalhabib99.github.io/mcp-doctor/) and [census](https://github.com/vishalhabib99/mcp-doctor/tree/main/census/2026-10):** 24 public servers checked; 3,923 servers and 147,646 tools scanned ([write-up](https://dev.to/vishalhabib99/i-scanned-3923-mcp-servers-1-in-4-tools-leaves-the-model-guessing-1n99)).
+- 📊 **[Leaderboard](https://vishalhabib99.github.io/mcp-doctor/) and [census](https://github.com/vishalhabib99/mcp-doctor/tree/main/census/2026-10):** 24 public servers graded, plus the full census data.
 
 </details>
 
@@ -135,12 +137,17 @@ https://github.com/user-attachments/assets/1b1daf9f-4137-4c2f-8934-c8102b05f970
 
 **The common thread:** AI output is worth shipping only when it can be checked against a source of truth: an IRS rule, a tool's schema, an API contract.
 
+**Working products**
+
 - 🏦 [`fin-assist`](https://github.com/vishalhabib99/fin-assist): catches wrong money figures in AI answers, against 102 sourced IRS, SSA and Medicare figures. **[Try it →](https://vishalhabib99.github.io/fin-assist/check/)**
-- 🔗 [`agent-handoff-check`](https://github.com/vishalhabib99/agent-handoff-check): blocks agent handoffs the customer never authorized; 0 of 18 attacks got through. **[Try it →](https://vishalhabib99.github.io/agent-handoff-check/)**
+- 🔗 [`agent-handoff-check`](https://github.com/vishalhabib99/agent-handoff-check): stops AI agents from doing more than the customer authorized. A [red team](https://github.com/vishalhabib99/agent-handoff-check#results) found 3 holes in v0.1; in a fresh blind test, v0.2 let through none of 18 unauthorized calls. **[Try it →](https://vishalhabib99.github.io/agent-handoff-check/)**
 - 🏷️ [`listing-claim-check`](https://github.com/vishalhabib99/listing-claim-check): checks AI-written listings; a [red team](https://github.com/vishalhabib99/listing-claim-check#results) broke it, published as-is. **[Try it →](https://vishalhabib99.github.io/listing-claim-check/)**
+
+**How I work as a PM**
+
+- 📄 [`ai-product-manager-portfolio`](https://github.com/vishalhabib99/ai-product-manager-portfolio): PRDs, decision memos and case studies ([T-Mobile](https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/case-studies/2026-09-tmobile-enterprise-agentic-platform.md), [eBay](https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/case-studies/2026-09-ebay-marketplace-platform.md)).
 - 📋 [`ai-product-manager-playbook`](https://github.com/vishalhabib99/ai-product-manager-playbook): AI PM templates and diagrams, strategy to sunset. **[Scorecard →](https://vishalhabib99.github.io/ai-product-manager-playbook/)** · **[Diagrams →](https://vishalhabib99.github.io/ai-product-manager-playbook/request-flow/)**
 - 🧭 [`ai-pm-skills`](https://github.com/vishalhabib99/ai-pm-skills): Claude Code skills for AI PMs. Asked the same product question 20 times with no evidence, plain Claude gave a verdict every time (14 of the 20 added that it was a judgment call); with `/build-or-not`, it said "can't decide yet" all 20 times.
-- 📄 [`ai-product-manager-portfolio`](https://github.com/vishalhabib99/ai-product-manager-portfolio): PRDs and case studies ([T-Mobile](https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/case-studies/2026-09-tmobile-enterprise-agentic-platform.md), [eBay](https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/case-studies/2026-09-ebay-marketplace-platform.md)).
 
 <details><summary><b>🗺️ Where my work sits in the AI stack</b>: shipped at work vs. built in the open</summary><br>
 
