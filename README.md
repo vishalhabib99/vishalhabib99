@@ -22,27 +22,26 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 ## 🩺 Agentic AI · mcp-doctor: evals and guardrails for AI agents and MCP servers
 
-**Try [`mcp-doctor`](https://github.com/vishalhabib99/mcp-doctor) now** (needs [uv](https://docs.astral.sh/uv)). Find the broken MCP servers in Claude, Cursor, VS Code and Codex, and repair the ones it can. It asks before it changes anything:
+**The problem:** AI agents reach outside tools through MCP servers. When a server breaks, the agent can lose its tools without telling you why.
+
+**What I built:** [`mcp-doctor`](https://github.com/vishalhabib99/mcp-doctor) checks whether an agent can really use a server, and blocks the release when a bug will break the agent, even if every grade is an A. **[Scan your server →](https://github.com/vishalhabib99/mcp-doctor/issues/new?template=scan-request.yml)**
+
+- **Real bugs, fixed upstream:** maintainers merged fixes for what it found at [Google](https://github.com/google/mcp-security/pull/323), [Microsoft](https://github.com/microsoft/AutoGenesis/pull/33), [NVIDIA](https://github.com/NVIDIA/aistore/pull/395) and [IBM](https://github.com/ibm-foundation/AssetOpsBench/pull/666).
+- **First outside CI user:** [`jupyter-mcp-server`](https://github.com/datalayer/jupyter-mcp-server/pull/488), after its maintainer asked for it.
+- **Tested at scale:** [3,923 servers and 147,646 tools scanned](https://dev.to/vishalhabib99/i-scanned-3923-mcp-servers-1-in-4-tools-leaves-the-model-guessing-1n99); 1 in 4 tools leaves the model guessing.
+- **Misses published:** finds [15,755 of 15,977 tools across 805 real servers](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/coverage.md), plus [150 bugs found and fixed in mcp-doctor itself](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/BUILD_LOG.md) ([postmortem](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/postmortem-69-bugs.md)).
+
+**Try it** (needs [uv](https://docs.astral.sh/uv)); it asks before it changes anything:
 
 ```bash
+# Find and repair broken MCP servers in Claude, Cursor, VS Code and Codex
 uvx mcp-server-lint@latest checkup --fix
-```
 
-Get a Python command-line tool that crashes on start running again:
-
-```bash
+# Get a Python command-line tool that crashes on start running again
 uvx mcp-server-lint@latest revive shell-gpt
 ```
 
-**[Exact errors and tested fixes for 6 popular tools →](https://vishalhabib99.github.io/mcp-doctor/python-tools/)** including shell-gpt, pgcli and hug.
-
-**Building a server or an agent?** AI agents reach outside tools through MCP servers. [`mcp-doctor`](https://github.com/vishalhabib99/mcp-doctor) checks whether an agent can really use a server, and blocks the release when a bug will break the agent, even if every grade is an A. **[Scan your server →](https://github.com/vishalhabib99/mcp-doctor/issues/new?template=scan-request.yml)**
-
-- **Coverage:** finds [15,755 of 15,977 tools across 805 real servers](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/coverage.md), every miss published.
-- **Census:** [3,923 servers and 147,646 tools scanned](https://dev.to/vishalhabib99/i-scanned-3923-mcp-servers-1-in-4-tools-leaves-the-model-guessing-1n99); 1 in 4 tools leaves the model guessing.
-- **Agent that fixes upstream:** its first real PR [merged at AMD's intellikit](https://github.com/AMDResearch/intellikit/pull/202) in 41 minutes.
-- **First outside CI user:** [`jupyter-mcp-server`](https://github.com/datalayer/jupyter-mcp-server/pull/488), after its maintainer asked for it.
-- **Dogfooding:** [150 bugs found and fixed in mcp-doctor itself](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/BUILD_LOG.md) ([postmortem](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/postmortem-69-bugs.md)).
+**[Tested fixes for 6 popular tools →](https://vishalhabib99.github.io/mcp-doctor/python-tools/)** including shell-gpt, pgcli and hug.
 
 <details><summary><b>What it does</b>: scan, guard, fuzz and verdict, fix-upstream, leaderboard</summary><br>
 
