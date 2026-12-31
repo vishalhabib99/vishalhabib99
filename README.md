@@ -6,11 +6,13 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 **Outside proof:** 208 merged PRs and 204 fixes across 176 outside repos, including **OpenAI, Apple, Google, Microsoft, NVIDIA, Amazon (AWS), Meta, AMD Research, Netflix** and 20 more companies ([details](#-proof-from-outside))
 
+🧭 **How I decide what to build:** I set the bar before I look. My last 24 `mcp-doctor` ideas: **3 built, 20 stopped**, 1 changed what the product reports ([decision log](https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/memos/2026-12-decision-log-part-2.md), [earlier calls](https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/memos/2026-10-what-i-decided-not-to-build.md)) · [What 129 replies from open-source maintainers taught me](https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/research/2026-10-what-maintainers-told-me.md)
+
 ## 💼 What I've shipped
 
 | | What I shipped | Results |
 |---|---|---|
-| 🏦 **Vanguard** | **Agentic Developer Experience:** the evals & guardrails framework used org-wide to build and ship AI agents, with golden-path templates and SDKs in the release path<br><br>**AI Digital Advisor:** the 0→1 agentic advisor for clients, now live with 10% of core clients | *DevEx:* **35%** faster from idea to production agent · **100%** of agent launches gated · **98–100%** of issues caught before release · used **org-wide**<br><br>*Advisor (beta results):* **85–96%** verified task success across use cases · **98%** financial-fact accuracy · **zero** unsafe actions |
+| 🏦 **Vanguard** | **Agentic Developer Experience:** the evals & guardrails framework used org-wide to build and ship AI agents, with golden-path templates and SDKs in the release path<br><br>**AI Digital Advisor:** the 0→1 agentic advisor for clients, now live with 10% of core clients | *DevEx:* **35%** faster from idea to production agent · **100%** of agent launches gated<br><br>*Advisor (beta results):* **85–96%** verified task success across use cases · **zero** unsafe actions |
 | 🏢 **T-Mobile** | T-Mobile's first enterprise agentic AI platform | **75%** adoption · **60%** containment · **80%** CSAT · **30%** fewer support calls |
 | 🛒 **eBay** | **Platform modernization:** API standardization and the move to cloud-native microservices across hundreds of teams<br><br>**Developer Experience:** self-service developer portal, SDK toolkits, and sandbox environments | *Platform:* **$300M+** in savings · **+35%** adoption · **99.9%** seller-API availability<br><br>*DevEx:* **40%** less integration time for third-party developers |
 
@@ -19,8 +21,6 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 🏅 **Patent:** sole inventor, U.S. provisional application for agentic AI orchestration and governance
 
 🏆 **Evals & Guardrails Framework**, Vanguard: used org-wide, presented at the 2026 Vanguard AI Summit · **Top Product Leader**, T-Mobile (2025) · AI strategy keynote to **1,200+**
-
-🧭 **How I decide what to build:** I set the bar before I look. My last 24 `mcp-doctor` ideas: **3 built, 20 stopped**, 1 changed what the product reports ([decision log](https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/memos/2026-12-decision-log-part-2.md), [earlier calls](https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/memos/2026-10-what-i-decided-not-to-build.md)) · [What 129 replies from open-source maintainers taught me](https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/research/2026-10-what-maintainers-told-me.md)
 
 ## 🩺 Agentic AI · mcp-doctor: evals and guardrails for AI agents and MCP servers
 
@@ -38,12 +38,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 ```bash
 # Find and repair broken MCP servers in Claude, Cursor, VS Code and Codex
 uvx mcp-server-lint@latest checkup --fix
-
-# Get a Python command-line tool that crashes on start running again
-uvx mcp-server-lint@latest revive shell-gpt
 ```
-
-**[Tested fixes for 6 popular tools →](https://vishalhabib99.github.io/mcp-doctor/python-tools/)** including shell-gpt, pgcli and hug.
 
 <details><summary><b>What it does</b>: checks that the tools an AI agent relies on really work, before launch and while it runs</summary><br>
 
