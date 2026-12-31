@@ -99,9 +99,9 @@ uvx mcp-server-lint@latest checkup --fix
 
 > "Thank you for the exact tools/list results and for explaining the effect on clients that use annotations for approval." ([`codebase-memory-mcp` maintainer](https://github.com/DeusData/codebase-memory-mcp/issues/2118#issuecomment-5609248676))
 
-<details><summary><b>▶️ 103-second walkthrough</b> (AI-narrated)</summary><br>
+<details><summary><b>▶️ 102-second walkthrough</b> (AI-narrated)</summary><br>
 
-https://github.com/user-attachments/assets/1b1daf9f-4137-4c2f-8934-c8102b05f970
+https://github.com/user-attachments/assets/3637c269-b0d0-4dbc-92dc-7ab6e2726fe6
 
 </details>
 
