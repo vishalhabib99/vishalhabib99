@@ -6,7 +6,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 **Outside proof:** 208 merged PRs and 204 fixes across 176 outside repos, including **OpenAI, Apple, Google, Microsoft, NVIDIA, Amazon (AWS), Meta, AMD Research, Netflix** and 20 more companies ([details](#-proof-from-outside))
 
-🧭 **How I decide what to build:** I set the bar before I look. My last 24 `mcp-doctor` ideas: **3 built, 20 stopped**, 1 changed what the product reports ([decision log](https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/memos/2026-12-decision-log-part-2.md), [earlier calls](https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/memos/2026-10-what-i-decided-not-to-build.md)) · [What 129 replies from open-source maintainers taught me](https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/research/2026-10-what-maintainers-told-me.md)
+🧭 **How I decide what to build:** I set the bar before I look. My last 24 `mcp-doctor` ideas: **3 built, 20 stopped**, 1 changed what the product reports ([decision log](https://github.com/vishalhabib99/ai-product-manager-portfolio/blob/main/memos/2026-12-decision-log-part-2.md)).
 
 ## 💼 What I've shipped
 
