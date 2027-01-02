@@ -14,7 +14,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 |---|---|---|
 | 🏦 **Vanguard** | **Agentic Developer Experience:** the evals & guardrails framework used org-wide to build and ship AI agents, with golden-path templates and SDKs in the release path | **35%** faster from idea to production agent · **100%** of agent launches gated |
 | 🏦 **Vanguard** | **AI Digital Advisor:** the 0→1 agentic advisor for clients, now live with 10% of core clients | *Beta results:* **85–96%** verified task success across use cases · **zero** unsafe actions |
-| 🏢 **T-Mobile** | T-Mobile's first enterprise agentic AI platform. **Product lead for T-Life (25M+ MAU); led a 40+ person org and mentored 3 PMs.** | **75%** adoption · **60%** containment · **80%** CSAT · **30%** fewer support calls |
+| 🏢 **T-Mobile** | T-Mobile's first enterprise agentic AI platform. **Product lead for T-Life (25M+ MAU); led a 40+ person cross-functional org and mentored 3 PMs.** | **75%** adoption · **60%** containment · **80%** CSAT · **30%** fewer support calls |
 | 🛒 **eBay** | **Platform modernization:** API standardization and the move to cloud-native microservices across hundreds of teams | **$300M+** in savings · **+35%** adoption · **99.9%** seller-API availability |
 | 🛒 **eBay** | **Developer Experience:** self-service developer portal, SDK toolkits, and sandbox environments | **40%** less integration time for third-party developers |
 
@@ -167,7 +167,7 @@ https://github.com/user-attachments/assets/3637c269-b0d0-4dbc-92dc-7ab6e2726fe6
   - Architecting the Agentic AI Digital Advisor from 0→1, now live with 10% of core clients (7+ use cases; beta results: 85–96% verified task success, 98% financial-fact accuracy, zero unsafe actions).
   - Scope: LLM orchestration, agent workflows, model evals (golden datasets and LLM judges, run in CI/CD) and FINRA/SEC-aligned responsible AI.
   - Earlier in fintech: digital lending modernization at Axis Bank.
-- 🏢 **SaaS & enterprise platforms: T-Mobile.** Product lead for T-Life, the flagship app ($3B+ LOB, 25M+ MAU); mentored 3 PMs and led a 40+ person org.
+- 🏢 **SaaS & enterprise platforms: T-Mobile.** Product lead for T-Life, the flagship app ($3B+ LOB, 25M+ MAU); mentored 3 PMs and led a 40+ person cross-functional org.
   - Launched T-Mobile's first enterprise agentic AI platform: **75% adoption, 60% containment, 80% CSAT, 30% fewer support calls**.
   - Built the IntentCX AI governance and eval framework (NIST AI RMF), adopted by 3 more teams.
   - AI personalization: **+27% engagement, +15% conversion**.
