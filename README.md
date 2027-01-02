@@ -13,7 +13,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 <table>
 <tr><th></th><th>What I shipped</th><th>Results</th></tr>
 <tr><td rowspan="2">🏦 <b>Vanguard</b></td><td><b>Agentic Developer Experience:</b> the evals &amp; guardrails framework used org-wide to build and ship AI agents, with golden-path templates and SDKs in the release path</td><td><b>35%</b> faster from idea to production agent · <b>100%</b> of agent launches gated</td></tr>
-<tr><td><b>AI Digital Advisor:</b> the 0→1 agentic advisor for clients, now live with 10% of core clients</td><td><i>Beta results:</i> <b>85–96%</b> verified task success across use cases · <b>zero</b> unsafe actions</td></tr>
+<tr><td><b>AI Digital Advisor:</b> the 0→1 agentic advisor for clients, now live with 10% of core clients. <b>Product lead, leading a 60+ person cross-functional team.</b></td><td><i>Beta results:</i> <b>85–96%</b> verified task success across use cases · <b>zero</b> unsafe actions</td></tr>
 <tr><td>🏢 <b>T-Mobile</b></td><td>T-Mobile's first enterprise agentic AI platform. <b>Product lead for T-Life (25M+ MAU); led a 40+ person cross-functional org and mentored 3 PMs.</b></td><td><b>75%</b> adoption · <b>60%</b> containment · <b>80%</b> CSAT · <b>30%</b> fewer support calls</td></tr>
 <tr><td rowspan="2">🛒 <b>eBay</b></td><td><b>Platform modernization:</b> API standardization and the move to cloud-native microservices across hundreds of teams</td><td><b>$300M+</b> in savings · <b>+35%</b> adoption · <b>99.9%</b> seller-API availability</td></tr>
 <tr><td><b>Developer Experience:</b> self-service developer portal, SDK toolkits, and sandbox environments</td><td><b>40%</b> less integration time for third-party developers</td></tr>
