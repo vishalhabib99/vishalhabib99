@@ -14,7 +14,7 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 |---|---|---|
 | 🏦 **Vanguard** | **Agentic Developer Experience:** the evals & guardrails framework used org-wide to build and ship AI agents, with golden-path templates and SDKs in the release path | **35%** faster from idea to production agent · **100%** of agent launches gated |
 | 🏦 **Vanguard** | **AI Digital Advisor:** the 0→1 agentic advisor for clients, now live with 10% of core clients | *Beta results:* **85–96%** verified task success across use cases · **zero** unsafe actions |
-| 🏢 **T-Mobile** | T-Mobile's first enterprise agentic AI platform | **75%** adoption · **60%** containment · **80%** CSAT · **30%** fewer support calls |
+| 🏢 **T-Mobile** | T-Mobile's first enterprise agentic AI platform. **Product lead for T-Life (25M+ MAU); led a 40+ person org and mentored 3 PMs.** | **75%** adoption · **60%** containment · **80%** CSAT · **30%** fewer support calls |
 | 🛒 **eBay** | **Platform modernization:** API standardization and the move to cloud-native microservices across hundreds of teams | **$300M+** in savings · **+35%** adoption · **99.9%** seller-API availability |
 | 🛒 **eBay** | **Developer Experience:** self-service developer portal, SDK toolkits, and sandbox environments | **40%** less integration time for third-party developers |
 
