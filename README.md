@@ -12,11 +12,13 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 | | What I shipped | Results |
 |---|---|---|
-| 🏦 **Vanguard** | **Agentic Developer Experience:** the evals & guardrails framework used org-wide to build and ship AI agents, with golden-path templates and SDKs in the release path<br><br>**AI Digital Advisor:** the 0→1 agentic advisor for clients, now live with 10% of core clients | *DevEx:* **35%** faster from idea to production agent · **100%** of agent launches gated<br><br>*Advisor (beta results):* **85–96%** verified task success across use cases · **zero** unsafe actions |
+| 🏦 **Vanguard** | **Agentic Developer Experience:** the evals & guardrails framework used org-wide to build and ship AI agents, with golden-path templates and SDKs in the release path | **35%** faster from idea to production agent · **100%** of agent launches gated |
+| 🏦 **Vanguard** | **AI Digital Advisor:** the 0→1 agentic advisor for clients, now live with 10% of core clients | *Beta results:* **85–96%** verified task success across use cases · **zero** unsafe actions |
 | 🏢 **T-Mobile** | T-Mobile's first enterprise agentic AI platform | **75%** adoption · **60%** containment · **80%** CSAT · **30%** fewer support calls |
-| 🛒 **eBay** | **Platform modernization:** API standardization and the move to cloud-native microservices across hundreds of teams<br><br>**Developer Experience:** self-service developer portal, SDK toolkits, and sandbox environments | *Platform:* **$300M+** in savings · **+35%** adoption · **99.9%** seller-API availability<br><br>*DevEx:* **40%** less integration time for third-party developers |
+| 🛒 **eBay** | **Platform modernization:** API standardization and the move to cloud-native microservices across hundreds of teams | **$300M+** in savings · **+35%** adoption · **99.9%** seller-API availability |
+| 🛒 **eBay** | **Developer Experience:** self-service developer portal, SDK toolkits, and sandbox environments | **40%** less integration time for third-party developers |
 
-📏 **How the Vanguard results are measured:** task success is checked against ground truth, and launch gates are set before build. Golden datasets and LLM judges, calibrated against human experts, run in CI/CD.
+📏 **How the Vanguard results are measured:** task success is checked against ground truth, launch gates are set before build, and LLM judges are calibrated against human experts.
 
 🏅 **Patent:** sole inventor, U.S. provisional application for agentic AI orchestration and governance
 
@@ -30,8 +32,9 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 
 - **Real bugs, fixed upstream:** maintainers merged fixes for what it found at [Google](https://github.com/google/mcp-security/pull/323), [Microsoft](https://github.com/microsoft/AutoGenesis/pull/33), [NVIDIA](https://github.com/NVIDIA/aistore/pull/395) and [IBM](https://github.com/ibm-foundation/AssetOpsBench/pull/666).
 - **In use:** [`jupyter-mcp-server`](https://github.com/datalayer/jupyter-mcp-server/pull/488) (1.4K★) runs it on every PR, after its maintainer asked for it.
-- **Tested at scale:** [3,923 servers and 147,646 tools scanned](https://dev.to/vishalhabib99/i-scanned-3923-mcp-servers-1-in-4-tools-leaves-the-model-guessing-1n99); 1 in 4 tools leaves the model guessing.
-- **Misses published:** finds [15,755 of 15,977 tools across 805 real servers](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/coverage.md), plus [150 bugs found and fixed in mcp-doctor itself](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/BUILD_LOG.md) ([postmortem](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/postmortem-69-bugs.md)).
+- **Misses published:** it finds [98.6% of tools across 805 real servers](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/coverage.md), and I log [every bug I fix in it](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/BUILD_LOG.md).
+
+<details><summary><b>What it does and how to try it</b>: checks that the tools an AI agent relies on really work, before launch and while it runs</summary><br>
 
 **Try it** (needs [uv](https://docs.astral.sh/uv)); it asks before it changes anything:
 
@@ -40,15 +43,14 @@ I lead agentic AI products from 0→1, and I build the evals and guardrails that
 uvx mcp-server-lint@latest checkup --fix
 ```
 
-<details><summary><b>What it does</b>: checks that the tools an AI agent relies on really work, before launch and while it runs</summary><br>
-
 <img src="https://raw.githubusercontent.com/vishalhabib99/mcp-doctor/main/docs/demo.svg" alt="Animated mcp-doctor demo in four steps: a server grades an A but has a bug that will break an agent, the release verdict BLOCKs it, --fix fixes it and the verdict becomes SHIP, then guard catches a live call that reported success without writing the file" width="700">
 
 - 🔍 **Checks the code (`scan`):** reads the code behind an agent's tools, without running it, and lists the problems that will break the agent first. To try it, open an issue with your repo URL ([example report](https://github.com/vishalhabib99/mcp-doctor/issues/9)). It also runs as a [GitHub Action](https://github.com/vishalhabib99/mcp-doctor#github-action) or a [Claude Code, Codex or Cursor plugin](https://github.com/vishalhabib99/mcp-doctor#plugin-for-claude-code-codex-and-cursor).
 - 🧪 **Tests it before launch ([`fuzz` and `verdict`](https://github.com/vishalhabib99/mcp-doctor#fuzz-and-verdict--launch-the-server-and-check-it)):** runs the tools with good and bad input to see if they crash, freeze or fail with a clear error. Then it gives one answer: SHIP, FIX-FIRST or BLOCK.
 - 🛡️ **Watches the agent at work ([`guard`](https://github.com/vishalhabib99/mcp-doctor#guard--catch-tool-calls-that-report-success-but-didnt-work)):** warns the agent when a tool says "done" but the work didn't happen, and looks for hidden instructions that trick an agent into leaking private data. In a Claude Code test, it stopped an agent from sending out a secret key and from planting a script that would run later.
 - 🤖 **Helps fix it ([`fix-upstream`](https://github.com/vishalhabib99/mcp-doctor/blob/main/plugin/skills/fix-upstream/SKILL.md)):** an AI agent writes and tests a fix for the project that has the bug, and I approve it before it goes out. Its first real fix was [merged at AMD's intellikit](https://github.com/AMDResearch/intellikit/pull/202) in 41 minutes ([write-up](https://dev.to/vishalhabib99/before-i-let-an-agent-open-prs-on-strangers-repos-i-made-it-earn-it-27od)).
-- 📊 **Shows how others score ([leaderboard](https://vishalhabib99.github.io/mcp-doctor/) and [census](https://github.com/vishalhabib99/mcp-doctor/tree/main/census/2026-10)):** grades for 24 public MCP servers, plus the full data behind the large-scale test above.
+- 📊 **Shows how others score ([leaderboard](https://vishalhabib99.github.io/mcp-doctor/) and [census](https://github.com/vishalhabib99/mcp-doctor/tree/main/census/2026-10)):** grades for 24 public MCP servers, plus the full data behind a larger test: [3,923 servers and 147,646 tools scanned](https://dev.to/vishalhabib99/i-scanned-3923-mcp-servers-1-in-4-tools-leaves-the-model-guessing-1n99); 1 in 4 tools leaves the model guessing.
+- 🐞 **Shows its own mistakes:** [150 bugs found and fixed in mcp-doctor itself](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/BUILD_LOG.md) ([postmortem](https://github.com/vishalhabib99/mcp-doctor/blob/main/docs/postmortem-69-bugs.md)).
 
 </details>
 
@@ -163,7 +165,7 @@ https://github.com/user-attachments/assets/3637c269-b0d0-4dbc-92dc-7ab6e2726fe6
 
 - 🏦 **Fintech: Vanguard.** Product strategy for **Digital Advisor** and **Personal Advisor** ($6B+ LOB, 4M+ MAU) at the world's second-largest asset manager (~$12T AUM).
   - Architecting the Agentic AI Digital Advisor from 0→1, now live with 10% of core clients (7+ use cases; beta results: 85–96% verified task success, 98% financial-fact accuracy, zero unsafe actions).
-  - Scope: LLM orchestration, agent workflows, model evals and FINRA/SEC-aligned responsible AI.
+  - Scope: LLM orchestration, agent workflows, model evals (golden datasets and LLM judges, run in CI/CD) and FINRA/SEC-aligned responsible AI.
   - Earlier in fintech: digital lending modernization at Axis Bank.
 - 🏢 **SaaS & enterprise platforms: T-Mobile.** Product lead for T-Life, the flagship app ($3B+ LOB, 25M+ MAU); mentored 3 PMs and led a 40+ person org.
   - Launched T-Mobile's first enterprise agentic AI platform: **75% adoption, 60% containment, 80% CSAT, 30% fewer support calls**.
